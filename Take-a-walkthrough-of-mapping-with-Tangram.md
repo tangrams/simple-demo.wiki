@@ -2,7 +2,7 @@ With the [Tangram map renderer](https://mapzen.com/projects/tangram), you can ma
 
 Follow this step-by-step walkthrough to make your first map with Tangram. You will get a sample Tangram map running on your machine and be able to make simple changes to the map's appearance by editing a few lines of code. 
 
-To complete this walkthrough, you need a computer with a supported [browser](https://get.webgl.org/), a text-editing software application, and [Python](https://www.python.org/downloads/), which may already be installed as part of your operating system. You will need to maintain an Internet connection while you are working so you can access the map source data, which is being streamed from Mapzen's servers. While the steps are written for Mac, you could use other operating systems with some modifications. It should take you about 30 minutes to complete the exercises. 
+To complete this walkthrough, you need a [browser that supports WebGL](https://get.webgl.org/), a text-editor, and [Python](https://www.python.org/downloads/), which may already be installed as part of your operating system. You will need to maintain an Internet connection while you are working so you can access the map source data, which is being streamed from Mapzen's servers. While the steps are written for a Mac, you could use other operating systems as long as you can run a web server locally. It should take you about 30 minutes to complete the exercises. 
 
 ###View the Tangram example map
 
