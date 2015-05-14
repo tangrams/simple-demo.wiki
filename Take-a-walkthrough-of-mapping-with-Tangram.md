@@ -1,13 +1,13 @@
-With the [Tangram map renderer](https://mapzen.com/projects/tangram), you can make beautiful and useful 2D and 3D maps in real time. With easy customizations, you can have fine control over almost every aspect of your map's appearance, including symbols, lighting, geometry, and feature labels, and be able to see your changes immediately. Tangram is free and [open source](https://github.com/tangrams/tangram), and supports several formats of vector data.
+With the [Tangram map renderer](https://mapzen.com/projects/tangram), you quickly can make beautiful and useful 2D and 3D maps. With easy customizations, you can have fine control over almost every aspect of your map's appearance, including symbols, lighting, geometry, and feature labels, and see your changes immediately. Tangram is free and [open source](https://github.com/tangrams/tangram), and supports several vector data formats.
 
 Follow this step-by-step walkthrough to make your first map with Tangram. You will get a sample Tangram map running on your machine and be able to make simple changes to the map's appearance by editing a few lines of code. 
 
-To complete this walkthrough, you need a [browser that supports WebGL](https://get.webgl.org/), a text-editor, and [Python](https://www.python.org/downloads/), which may already be installed as part of your operating system. You will need to maintain an Internet connection while you are working so you can access the map source data, which is being streamed from Mapzen's servers. While the steps are written for a Mac, you could use other operating systems as long as you can run a web server locally. It should take you about 30 minutes to complete the exercises. 
+To complete this walkthrough, you need a [browser that supports WebGL](https://get.webgl.org/), a text editor, and [Python](https://www.python.org/downloads/), which may already be installed as part of your operating system. You will need to maintain an Internet connection while you are working so you can access the map source data, which is being streamed from Mapzen's servers. While the steps are written for a Mac, you could use other operating systems as long as you can run a web server locally. It should take you about 30 minutes to complete the exercises. 
 
 ###View the Tangram example map
 
 1. Open a browser to the [Tangram sample website](tangrams.github.io/simple-demo/). This is an example map showing some of the basic features of Tangram. By default, the map opens to the southern (lower) tip of Manhattan in New York City, United States.
-2. Use your mouse to pan and zoom the map. Take note of the map's appearance, as you will be updating the scene later on in the exercise.
+2. Use your mouse to pan and zoom the map. Take note of the map's appearance, as you will be updating the scene later in the exercise.
 
 ![simple-demo initial map](/images/map-with-tangram/simple-demo-initial.png)
 
@@ -15,10 +15,10 @@ To complete this walkthrough, you need a [browser that supports WebGL](https://g
 
 ###Download the Tangram simple-demo repository
 
-The style files are stored in a GitHub software repository called tangrams/simple-demo. GitHub enables collaboration when developing projects.
+The style files are stored in a GitHub software repository called tangrams/simple-demo.
 
 1. Navigate to [https://github.com/tangrams/simple-demo](https://github.com/tangrams/simple-demo).
-2. Make a copy of the simple-demo repository. You can choose to download the .zip file from the link on the page, or [clone the repository](https://help.github.com/articles/cloning-a-repository/) using the GitHub client application or command line utilities. Access to the repository is public, so you do not need to be signed in with a GitHub account. However, if you want to do more advanced work with Tangram and build your own maps that use data from Mapzen’s servers, you need a GitHub account and also a [developer access key](http://mapzen.com/developers).
+2. Make a copy of the simple-demo repository. You can choose to download the .zip file from the link on the page, or [clone the repository](https://help.github.com/articles/cloning-a-repository/) using the GitHub client application or command line utilities. Access to the repository is public, so you do not need to be signed in with a GitHub account. However, if you want to do more advanced work with Tangram and build your own maps that use data from Mapzen’s servers, you will need a GitHub account to obtain a [developer access key](http://mapzen.com/developers).
 3. Open the local simple-demo folder and explore the contents. 
 ![simple-demo repository files](/images/map-with-tangram/repo-files.png)
 
@@ -30,7 +30,7 @@ You were viewing the demo on a remote server before, but now you will set it up 
 
 When you are running the demo locally, the map styling information (scene.yaml) and the files used to build the webpage (such as index.html) are coming from your machine. However, the underlying map data is vector tiles from Mapzen’s servers.
 
-Vector tiles are square-shaped chunks of geographic data that contain the underlying geometry for map features, such as lines and points. Information about how map features are drawn is maintained in a separate stylesheet file. Vector tiles are more flexible than raster tiles, which are images that already have the visual appearance of the map features integrated in them. The steps in this walkthrough would be much different with raster tiles because you’d need to regenerate the tile images themselves each time you made a change to the styling, rather than only updating a stylesheet.
+Vector tiles are square-shaped collections of geographic data that contain the map feature geometry, such as lines and points. Information about how map features are drawn is maintained in a separate stylesheet file. Vector tiles are more flexible than raster tiles, which are images that already have the visual appearance of the map features integrated in them. The steps in this walkthrough would be much different with raster tiles because you’d need to regenerate the tile images themselves each time you made a change to the styling, rather than only updating a stylesheet.
 
 > Tip:  By default, terminal windows open into your home directory, so you will need to drill into the folder structure to get to the simple-demo folder. Alternatively, add a shortcut to your context menu so you can right-click a folder in Finder and start the terminal window in that location. To enable this, open System Preferences, click Keyboard, and click Shortcuts. In the list, click Services and check New Terminal at Folder.
 
