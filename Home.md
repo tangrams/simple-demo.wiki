@@ -1,1 +1,1 @@
-This repository contains the files used to build a simple map created with Tangram. This wiki has a step-by-step walkthrough tutorial that you can follow to learn more about mapping with Tangram. 
+This repository contains the files used to build a simple map created with Tangram. For a tutorial about how to get started with Tangram using the simple-demo data, see the [Tangram walkthrough](https://github.com/tangrams/tangram-doc/blob/master/walkthrough.md). 
